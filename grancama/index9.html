@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil de usuario</title>
+  <script src="tailwind.js"></script>
+</head>
+
+<!-- min-h-screen: hace que el body mida al menos toda la altura de pantalla -->
+<body class="bg-stone-300 min-h-screen flex justify-center items-center p-4">
+
+  <!-- Card -->
+  <div class="bg-zinc-100 border border-gray-400 rounded-xl shadow-lg p-5 w-full lg:w-1/2 flex flex-col gap-4">
+
+    <!-- Imagen circular -->
+    <div class="flex justify-center">
+      <img class="rounded-full" width="200" height="200" src="jeff.png" alt="Foto perfil" />
+    </div>
+
+    <h1 class="text-center font-bold text-xl">Jefferson Sanchez</h1>
+
+    <!-- Email -->
+    <input class="border border-gray-300 rounded-xl px-2 py-2" type="email" placeholder="Email" />
+
+    <!-- Rol -->
+    <select class="border border-gray-300 rounded-xl px-2 py-2">
+      <option>User</option>
+      <option>Administrator</option>
+    </select>
+
+    <!-- Editar perfil: enlace estilo botón -->
+    <a class="bg-blue-600 text-white rounded-md px-2 py-2 w-full text-center hover:bg-blue-400 transition duration-300"
+       href="#">
+      Editar perfil
+    </a>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repachon2</title>
+    <script src="tailwind.js"></script>
+</head>
+<!-- Fondo de la card con bg -->
+<body class="bg-gray-300 flex justify-center mt-10">
+    <!-- flex (lo activa) justify-center centra horizontalmente porque el flex está en fila (por defecto) -->
+    <!-- mt-10 lo aleja del techo para que no esté pegado-->
+
+    <!-- Creación de la card -->
+    <div class="bg-white border-2 border-blue-600 rounded-lg shadow-xl w-80 p-4 flex flex-col gap-4">
+    <!-- w-80 se encarga de comprimir la card para que sea más compactada y sea como cajita -->
+        <!-- En lugar de w-80, se puede usar lg:w-1/2 para responsive -->
+    <!-- p es el padding es decir internamente se mete más para que no esté todo pegado a la card -->
+
+    <!-- flex hace que cada uno se coloque al costado del otro porque por defecto esta como flex-row
+    Título    Texto    Botón 
+    -->
+
+    <!-- mientras que flex-col hace que se coloque debajo del otro
+    Título
+    Texto
+    Botón
+    -->
+
+    <!-- gap-4 es la repación entre los elementos -->
+        <!-- También puedes usar mt-# para separarlos por indpendiente-->
+    
+        <h1 class="text-xl font-bold">Título</h1>
+        <p>Tres tristes tigres, tragaban trigo en un trigal, en tres tristes trastos,tragaban trigo tres tristes tigres.</p>
+        <button class="bg-black text-white border rounded-lg px-2 py-2 hover:bg-gray-600">
+            Botón de acción
+        </button>
+     </div>
+</body>
+</html>

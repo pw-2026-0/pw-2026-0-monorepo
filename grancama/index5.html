@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 4 - Navbar responsive</title>
+
+  <script src="tailwind.js"></script>
+
+  <!-- CSS solo para fonts -->
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body class="bg-gray-300 p-4">
+
+  <!-- NAVBAR contenedor:
+       - móvil: flex-col (apilado)
+       - md: flex-row (fila)
+       - justify-between: separa extremos en fila
+       - items-center: alinea verticalmente -->
+  <div class="bg-white border-2 border-purple-400 rounded-md shadow-lg p-4
+              flex flex-col md:flex-row md:justify-between items-center gap-4">
+
+    <!-- Logo con font distinta (CSS) -->
+    <h1 class="mifont text-2xl font-bold">
+      <!-- Dos spans para 2 colores con la misma fuente -->
+      <span class="text-blue-600">REPACHON</span>
+      <span class="text-purple-500">PRO</span>
+    </h1>
+
+    <!-- Links:
+         - móvil: en columna (opcional)
+         - md: en fila
+         - gap para separar -->
+    <div class="flex flex-col md:flex-row gap-4 text-purple-500 font-medium">
+      <a class="hover:text-black transition duration-300" href="#">Enlace 1</a>
+      <a class="hover:text-black transition duration-300" href="#">Enlace 2</a>
+      <a class="hover:text-black transition duration-300" href="#">Enlace 3</a>
+    </div>
+
+    <!-- Botón de acción -->
+    <button class="bg-black text-white px-7 py-2 rounded-md hover:bg-gray-700 transition duration-300">
+      Login
+    </button>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+
+.g1{
+    background-color: peru;
+}
+
+.gravitas-one-regular{
+    font-family: "Gravitas One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: "BigBlueTermiPlusNerdFont";
+    src: url("./fonts/BigBlueTermPlusNerdFont-Regular.ttf");
+}
+
+.BigBlueTermiPlusNerdFont{
+    font-family: "BigBlueTermiPlusNerdFont";
+}
+
+a:visited{
+    color: #b8e;
+}
+
+.titulo:hover{
+    background-color: aquamarine;
+}

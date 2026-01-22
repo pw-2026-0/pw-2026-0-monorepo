@@ -1,0 +1,10 @@
+/* 1) Declaras una fuente local (coloca el .ttf en la carpeta fonts) */
+@font-face {
+  font-family: "MiFont";
+  src: url("./fonts/MiFont.ttf");
+}
+
+/* 2) Clase para aplicar la fuente donde quieras */
+.mifont {
+  font-family: "MiFont";
+}

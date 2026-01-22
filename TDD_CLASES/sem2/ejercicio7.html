@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 7</title>
+    <!-- <script src="/tailwind.js"></script> -->
+    <script src="/tailwind.js"></script>
+</head>
+<body class="bg-gray-300 flex justify-center">
+    <div class="border rounded-md border-gray-300 mt-10 px-4 py-2 bg-white w-96">
+        <h1 class="text-4xl mb-4">Registro</h1>
+        <form class="grid grid-cols-1 gap-2">
+            <!-- Ordenamiento block del form para que deje -->
+             <!-- de ser inline -->
+            <label> 
+            <!-- Otra opcón es usar un grid para que tenga -->
+            <!-- una sola columna -->
+                Nombre Completo:
+            </label>
+            <input class="rounded-md px-2 py-1 border border-gray-500 focus:outline-orange-600" type="text">
+            <label>
+                Correo Electrónico:
+            </label>
+            <input class="rounded-md px-2 py-1 border border-gray-500 focus:outline-orange-600" type="text">
+            <label>
+                Contraseña:
+            </label>
+            <input class="rounded-md px-2 py-1 border border-gray-500 focus:outline-orange-600" type="password">
+            <label>
+                Confirmación de contraseña:
+            </label>
+            <input class="rounded-md px-2 py-1 border border-gray-500 focus:outline-orange-600" type="password">
+            <label>
+                País
+            </label>
+            <select class="rounded-md px-2 py-2 border border-gray-500 focus:outline-orange-600">
+                <option>Perú</option>
+                <option>Venezuela</option>
+                <option>Argentina</option>
+            </select>
+            <div>
+                <label>
+                Revisó los términos y condiciones: 
+                </label>
+                <input class="accent-blue-500" type="checkbox">
+            </div>
+            <button class="bg-blue-500 rounded-md px-2 py-1 text-white font-semibold hover:bg-blue-400">
+                Enviar
+            </button>
+        </form>
+    </div>
+</body>
+</html>

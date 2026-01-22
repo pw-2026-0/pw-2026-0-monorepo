@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "BigBlueTermiPlusNerdFont";
+    src: url("/Ejercicio4/fonts/BigBlueTermPlusNerdFont-Regular.ttf");
+}
+
+.BigBlueTermiPlusNerdFont{
+    font-family: "BigBlueTermiPlusNerdFont";
+}

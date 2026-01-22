@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 6 - Tabla</title>
+  <script src="tailwind.js"></script>
+</head>
+
+<body class="bg-gray-300 p-4">
+
+  <!-- overflow-x-auto: permite scroll horizontal si la tabla es muy ancha -->
+  <div class="overflow-x-auto">
+
+    <!-- w-full: ocupa todo el ancho disponible -->
+    <table class="w-full bg-blue-300 border-2 border-blue-600">
+      <thead>
+        <!-- Header diferenciado -->
+        <tr class="bg-blue-900 text-white">
+          <th class="border p-2">Nombre</th>
+          <th class="border p-2">Categoría</th>
+          <th class="border p-2">Estado</th>
+          <th class="border p-2">Acción</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- hover:bg-...: cambia el fondo al pasar el mouse -->
+        <tr class="hover:bg-blue-100 transition duration-300">
+          <td class="border p-2">Nombre1</td>
+          <td class="border p-2">A1</td>
+          <td class="border p-2">ON</td>
+          <td class="border p-2">+</td>
+        </tr>
+
+        <tr class="hover:bg-blue-100 transition duration-300">
+          <td class="border p-2">Nombre2</td>
+          <td class="border p-2">A2</td>
+          <td class="border p-2">OFF</td>
+          <td class="border p-2">-</td>
+        </tr>
+
+        <tr class="hover:bg-blue-100 transition duration-300">
+          <td class="border p-2">Nombre3</td>
+          <td class="border p-2">A3</td>
+          <td class="border p-2">ON</td>
+          <td class="border p-2">+</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 2 - Card</title>
+
+  <!-- Tailwind local (como vienes usando) -->
+  <script src="tailwind.js"></script>
+</head>
+
+<!-- BODY con flex para centrar horizontalmente -->
+<body class="bg-gray-300 flex justify-center mt-10 p-4">
+
+  <!-- CARD: caja con ancho definido, padding interno, bordes redondeados y sombra -->
+  <div class="bg-white w-80 border-2 border-blue-600 rounded-lg shadow-xl p-4
+              flex flex-col gap-4">
+    <!-- flex flex-col: apila hijos (título/párrafo/botón) -->
+    <!-- gap-4: separa los hijos sin usar mt en cada uno -->
+
+    <h1 class="text-xl font-bold">Título</h1>
+
+    <p>
+      Texto descriptivo de la card. Aquí va tu contenido.
+    </p>
+
+    <!-- Botón con hover -->
+    <button class="bg-black text-white rounded-lg px-2 py-2 hover:bg-gray-600">
+      Botón de acción
+    </button>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repachon3</title>
+    <script src="tailwind.js"></script>
+</head>
+<body class="bg-gray-300 flex justify-center mt-10 p-4">
+    <!-- No te olvides de p-# porque esto te permitirá que no te quedes pegado a la parte de abajo del pantalla -->
+
+    <!-- Nuevamente una card-->
+    <div class="bg-white flex flex-col lg:flex-row gap-2 border-2 border-orange-500 rounded-md w-80 p-4 shadow-xl lg:w-1/2">
+        <img class="rounded-md" src="playa.avif" alt="">
+        <!-- Si envuelves lo demás en un div harás que la imagen cuando lg:flex-row se coloque en una columna hacia la izquierda y todo lo demás a su costado y declarar más cositas para que no se pegue porque ahora solo está afectando a la imagen-->
+        <div class="flex flex-col gap-2">
+            <h1 class="text-2xl font-bold">Playas de los resorts del Grupo Barceló</h1>
+            <p>Playa del Barceló Maya en Riviera Maya, conocida por sus aguas turquesas y actividades acuáticas, y la Playa de Barceló Huatulco, descrita como preciosa pero a veces con oleaje fuerte, ofreciendo arena blanca y servicios de hotel. También puede referirse al Hotel Barceló Playa Blanca en Lanzarote, que ofrece vistas a Fuerteventura, y en general a las opciones de playa en destinos como México (Riviera Maya, Huatulco) y España (Lanzarote), con opciones de todo incluido, vida salvaje y entretenimiento. </p>
+            <button class="bg-black text-white px-2 py-2 w-full border rounded-md hover:bg-gray-700">
+    <!-- !!! w-full -->
+            Viajar
+        </button>
+        </div>
+    </div>
+</body>
+</html>

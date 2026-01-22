@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P2 - Sección de Servicios</title>
+
+  <!-- Tailwind (como vienes usando en clase) -->
+  <script src="tailwind.js"></script>
+</head>
+
+<body class="bg-gray-100 p-4">
+  <!--
+    SECCIÓN DE SERVICIOS
+    - En Bootstrap sería: container > row > col
+    - Con Tailwind lo reemplazamos con: grid + breakpoints
+      * móvil: 1 columna
+      * tablet: 2 columnas
+      * desktop: 3 columnas (fila horizontal)
+  -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+    <!-- CARD 1 -->
+    <div class="bg-blue-200 p-5 rounded-lg shadow-md text-center">
+      <!-- Imagen/Icono arriba (centrado) -->
+      <div class="flex justify-center">
+        <img src="https://via.placeholder.com/80" alt="Icono servicio 1" />
+      </div>
+
+      <!-- Separación entre imagen y título: usamos mt-2 (aprox. 10px) -->
+      <h2 class="text-xl font-bold mt-2">Servicio 1</h2>
+
+      <!-- Descripción -->
+      <p class="text-sm mt-2">
+        Descripción breve del servicio. Explica en 1–2 líneas qué ofrece.
+      </p>
+
+      <!-- Enlace estilo botón (abajo) -->
+      <a
+        href="#"
+        class="bg-black text-white rounded-md px-4 py-2 inline-block mt-4 hover:bg-gray-700 transition duration-300"
+      >
+        Ver más
+      </a>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="bg-green-200 p-5 rounded-lg shadow-md text-center">
+      <div class="flex justify-center">
+        <img src="https://via.placeholder.com/80" alt="Icono servicio 2" />
+      </div>
+
+      <h2 class="text-xl font-bold mt-2">Servicio 2</h2>
+
+      <p class="text-sm mt-2">
+        Descripción breve del servicio. Misma estructura, tarjeta idéntica.
+      </p>
+
+      <a
+        href="#"
+        class="bg-black text-white rounded-md px-4 py-2 inline-block mt-4 hover:bg-gray-700 transition duration-300"
+      >
+        Ver más
+      </a>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="bg-purple-200 p-5 rounded-lg shadow-md text-center">
+      <div class="flex justify-center">
+        <img src="https://via.placeholder.com/80" alt="Icono servicio 3" />
+      </div>
+
+      <h2 class="text-xl font-bold mt-2">Servicio 3</h2>
+
+      <p class="text-sm mt-2">
+        Descripción breve del servicio. Mantén el diseño consistente.
+      </p>
+
+      <a
+        href="#"
+        class="bg-black text-white rounded-md px-4 py-2 inline-block mt-4 hover:bg-gray-700 transition duration-300"
+      >
+        Ver más
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>

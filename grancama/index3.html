@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 3 - Card con imagen</title>
+  <script src="tailwind.js"></script>
+</head>
+
+<body class="bg-gray-300 flex justify-center mt-10 p-4">
+
+  <!-- w-80: ancho compacto en móvil/normal
+       lg:w-1/2: en desktop crece y se ve más “pro” -->
+  <div class="bg-white w-80 lg:w-1/2 border-2 border-orange-500 rounded-md shadow-xl p-4
+              flex flex-col gap-4">
+
+    <!-- Imagen arriba (top) -->
+    <img class="rounded-md" src="playa.avif" alt="Imagen de ejemplo" />
+
+    <h1 class="text-2xl font-bold">Título de la card</h1>
+
+    <p>
+      Descripción. Texto que explica el contenido de la card.
+    </p>
+
+    <!-- w-full: botón ocupa todo el ancho de la card -->
+    <button class="bg-black text-white rounded-md px-2 py-2 w-full hover:bg-gray-700">
+      Acción
+    </button>
+
+  </div>
+
+</body>
+</html>
